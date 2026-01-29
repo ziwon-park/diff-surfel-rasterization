@@ -31,3 +31,11 @@ This is the rasterization engine for the paper "2D Gaussian Splatting for  Geome
 }</code></pre>
   </div>
 </section>
+
+
+## Installation
+
+```bash
+CC=/usr/bin/gcc-11 CXX=/usr/bin/g++-11 CUDAHOSTCXX=/usr/bin/g++-11 \
+python -m pip install -e . --no-build-isolation -v
+```

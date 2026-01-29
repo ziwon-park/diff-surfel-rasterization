@@ -1,0 +1,144 @@
+Using pip 25.3 from /home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/pip (python 3.10)
+Non-user install because site-packages writeable
+Created temporary directory: /tmp/pip-build-tracker-x31nzggj
+Initialized build tracking at /tmp/pip-build-tracker-x31nzggj
+Created build tracker: /tmp/pip-build-tracker-x31nzggj
+Entered build tracker: /tmp/pip-build-tracker-x31nzggj
+Created temporary directory: /tmp/pip-install-5p001kug
+Created temporary directory: /tmp/pip-ephem-wheel-cache-hb64xqh4
+Obtaining file:///home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization
+  Added file:///home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization to build tracker '/tmp/pip-build-tracker-x31nzggj'
+  Checking if build backend supports build_editable: started
+  Running command Checking if build backend supports build_editable
+  Checking if build backend supports build_editable: finished with status 'done'
+  Created temporary directory: /tmp/pip-modern-metadata-ksmu3m76
+  Preparing editable metadata (pyproject.toml): started
+  Running command Preparing editable metadata (pyproject.toml)
+  /home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/utils/cpp_extension.py:28: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+    from pkg_resources import packaging  # type: ignore[attr-defined]
+  running dist_info
+  creating /tmp/pip-modern-metadata-ksmu3m76/diff_surfel_rasterization.egg-info
+  writing /tmp/pip-modern-metadata-ksmu3m76/diff_surfel_rasterization.egg-info/PKG-INFO
+  writing dependency_links to /tmp/pip-modern-metadata-ksmu3m76/diff_surfel_rasterization.egg-info/dependency_links.txt
+  writing top-level names to /tmp/pip-modern-metadata-ksmu3m76/diff_surfel_rasterization.egg-info/top_level.txt
+  writing manifest file '/tmp/pip-modern-metadata-ksmu3m76/diff_surfel_rasterization.egg-info/SOURCES.txt'
+  reading manifest file '/tmp/pip-modern-metadata-ksmu3m76/diff_surfel_rasterization.egg-info/SOURCES.txt'
+  adding license file 'LICENSE.md'
+  writing manifest file '/tmp/pip-modern-metadata-ksmu3m76/diff_surfel_rasterization.egg-info/SOURCES.txt'
+  creating '/tmp/pip-modern-metadata-ksmu3m76/diff_surfel_rasterization-0.0.1.dist-info'
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+  Source in /home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization has version 0.0.1, which satisfies requirement diff_surfel_rasterization==0.0.1 from file:///home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization
+  Removed diff_surfel_rasterization==0.0.1 from file:///home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization from build tracker '/tmp/pip-build-tracker-x31nzggj'
+Created temporary directory: /tmp/pip-unpack-w1vzf7h5
+Building wheels for collected packages: diff_surfel_rasterization
+  Destination directory: /tmp/pip-ephem-wheel-cache-hb64xqh4/wheels/37/99/9b/a601cce16e06ac76d36f115d439af2811f481231ba2fbe080e/tmpvi4m7jg9
+  Building editable for diff_surfel_rasterization (pyproject.toml): started
+  Running command Building editable for diff_surfel_rasterization (pyproject.toml)
+  /home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/utils/cpp_extension.py:28: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+    from pkg_resources import packaging  # type: ignore[attr-defined]
+  running editable_wheel
+  creating /tmp/pip-ephem-wheel-cache-hb64xqh4/wheels/37/99/9b/a601cce16e06ac76d36f115d439af2811f481231ba2fbe080e/tmpvi4m7jg9/.tmp-ib_a1xz3/diff_surfel_rasterization.egg-info
+  writing /tmp/pip-ephem-wheel-cache-hb64xqh4/wheels/37/99/9b/a601cce16e06ac76d36f115d439af2811f481231ba2fbe080e/tmpvi4m7jg9/.tmp-ib_a1xz3/diff_surfel_rasterization.egg-info/PKG-INFO
+  writing dependency_links to /tmp/pip-ephem-wheel-cache-hb64xqh4/wheels/37/99/9b/a601cce16e06ac76d36f115d439af2811f481231ba2fbe080e/tmpvi4m7jg9/.tmp-ib_a1xz3/diff_surfel_rasterization.egg-info/dependency_links.txt
+  writing top-level names to /tmp/pip-ephem-wheel-cache-hb64xqh4/wheels/37/99/9b/a601cce16e06ac76d36f115d439af2811f481231ba2fbe080e/tmpvi4m7jg9/.tmp-ib_a1xz3/diff_surfel_rasterization.egg-info/top_level.txt
+  writing manifest file '/tmp/pip-ephem-wheel-cache-hb64xqh4/wheels/37/99/9b/a601cce16e06ac76d36f115d439af2811f481231ba2fbe080e/tmpvi4m7jg9/.tmp-ib_a1xz3/diff_surfel_rasterization.egg-info/SOURCES.txt'
+  reading manifest file '/tmp/pip-ephem-wheel-cache-hb64xqh4/wheels/37/99/9b/a601cce16e06ac76d36f115d439af2811f481231ba2fbe080e/tmpvi4m7jg9/.tmp-ib_a1xz3/diff_surfel_rasterization.egg-info/SOURCES.txt'
+  adding license file 'LICENSE.md'
+  writing manifest file '/tmp/pip-ephem-wheel-cache-hb64xqh4/wheels/37/99/9b/a601cce16e06ac76d36f115d439af2811f481231ba2fbe080e/tmpvi4m7jg9/.tmp-ib_a1xz3/diff_surfel_rasterization.egg-info/SOURCES.txt'
+  creating '/tmp/pip-ephem-wheel-cache-hb64xqh4/wheels/37/99/9b/a601cce16e06ac76d36f115d439af2811f481231ba2fbe080e/tmpvi4m7jg9/.tmp-ib_a1xz3/diff_surfel_rasterization-0.0.1.dist-info'
+  creating /tmp/pip-ephem-wheel-cache-hb64xqh4/wheels/37/99/9b/a601cce16e06ac76d36f115d439af2811f481231ba2fbe080e/tmpvi4m7jg9/.tmp-ib_a1xz3/diff_surfel_rasterization-0.0.1.dist-info/WHEEL
+  running build_py
+  running build_ext
+  /home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/utils/cpp_extension.py:414: UserWarning: The detected CUDA version (12.6) has a minor version mismatch with the version that was used to compile PyTorch (12.1). Most likely this shouldn't be a problem.
+    warnings.warn(CUDA_MISMATCH_WARN.format(cuda_str_version, torch.version.cuda))
+  /home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/utils/cpp_extension.py:424: UserWarning: There are no /usr/bin/g++-11 version bounds defined for CUDA version 12.6
+    warnings.warn(f'There are no {compiler_name} version bounds defined for CUDA version {cuda_str_version}')
+  building 'diff_surfel_rasterization._C' extension
+  creating /tmp/tmp33_4x3zd.build-temp/cuda_rasterizer
+  Emitting ninja build file /tmp/tmp33_4x3zd.build-temp/build.ninja...
+  Compiling objects...
+  Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+  [1/5] /usr/local/cuda-12.6/bin/nvcc  -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include/TH -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include/THC -I/usr/local/cuda-12.6/include -I/home/ubuntuurl/anaconda3/envs/3dgs/include/python3.10 -c -c /home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/cuda_rasterizer/forward.cu -o /tmp/tmp33_4x3zd.build-temp/cuda_rasterizer/forward.o -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"'' -I/home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/third_party/glm/ -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=_C -D_GLIBCXX_USE_CXX11_ABI=0 -gencode=arch=compute_89,code=compute_89 -gencode=arch=compute_89,code=sm_89 -ccbin /usr/bin/gcc-11 -std=c++17
+  /home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/cuda_rasterizer/auxiliary.h(197): warning #177-D: variable "p_proj" was declared but never referenced
+     float3 p_proj = { p_hom.x * p_w, p_hom.y * p_w, p_hom.z * p_w };
+            ^
+
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+  [2/5] /usr/local/cuda-12.6/bin/nvcc  -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include/TH -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include/THC -I/usr/local/cuda-12.6/include -I/home/ubuntuurl/anaconda3/envs/3dgs/include/python3.10 -c -c /home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/cuda_rasterizer/backward.cu -o /tmp/tmp33_4x3zd.build-temp/cuda_rasterizer/backward.o -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"'' -I/home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/third_party/glm/ -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=_C -D_GLIBCXX_USE_CXX11_ABI=0 -gencode=arch=compute_89,code=compute_89 -gencode=arch=compute_89,code=sm_89 -ccbin /usr/bin/gcc-11 -std=c++17
+  /home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/cuda_rasterizer/auxiliary.h(197): warning #177-D: variable "p_proj" was declared but never referenced
+     float3 p_proj = { p_hom.x * p_w, p_hom.y * p_w, p_hom.z * p_w };
+            ^
+
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+  /home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/cuda_rasterizer/backward.cu(321): warning #177-D: variable "w" was declared but never referenced
+       const float w = alpha * T;
+                   ^
+
+  /home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/cuda_rasterizer/backward.cu(212): warning #177-D: variable "dL_dmax_dweight" was declared but never referenced
+     float dL_dmax_dweight;
+           ^
+
+  /home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/cuda_rasterizer/backward.cu(248): warning #177-D: variable "ddelx_dx" was declared but never referenced
+     const float ddelx_dx = 0.5 * W;
+                 ^
+
+  /home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/cuda_rasterizer/backward.cu(249): warning #177-D: variable "ddely_dy" was declared but never referenced
+     const float ddely_dy = 0.5 * H;
+                 ^
+
+  [3/5] /usr/local/cuda-12.6/bin/nvcc  -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include/TH -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include/THC -I/usr/local/cuda-12.6/include -I/home/ubuntuurl/anaconda3/envs/3dgs/include/python3.10 -c -c /home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/cuda_rasterizer/rasterizer_impl.cu -o /tmp/tmp33_4x3zd.build-temp/cuda_rasterizer/rasterizer_impl.o -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"'' -I/home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/third_party/glm/ -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=_C -D_GLIBCXX_USE_CXX11_ABI=0 -gencode=arch=compute_89,code=compute_89 -gencode=arch=compute_89,code=sm_89 -ccbin /usr/bin/gcc-11 -std=c++17
+  /home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/cuda_rasterizer/auxiliary.h(197): warning #177-D: variable "p_proj" was declared but never referenced
+     float3 p_proj = { p_hom.x * p_w, p_hom.y * p_w, p_hom.z * p_w };
+            ^
+
+  Remark: The warnings can be suppressed with "-diag-suppress <warning-number>"
+
+  [4/5] /usr/bin/g++-11 -MMD -MF /tmp/tmp33_4x3zd.build-temp/ext.o.d -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /home/ubuntuurl/anaconda3/envs/3dgs/include -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /home/ubuntuurl/anaconda3/envs/3dgs/include -fPIC -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include/TH -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include/THC -I/usr/local/cuda-12.6/include -I/home/ubuntuurl/anaconda3/envs/3dgs/include/python3.10 -c -c /home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/ext.cpp -o /tmp/tmp33_4x3zd.build-temp/ext.o -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=_C -D_GLIBCXX_USE_CXX11_ABI=0 -std=c++17
+  [5/5] /usr/local/cuda-12.6/bin/nvcc  -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include/torch/csrc/api/include -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include/TH -I/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/include/THC -I/usr/local/cuda-12.6/include -I/home/ubuntuurl/anaconda3/envs/3dgs/include/python3.10 -c -c /home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/rasterize_points.cu -o /tmp/tmp33_4x3zd.build-temp/rasterize_points.o -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"'' -I/home/ubuntuurl/ziwon/2dgs/2dgs_planner/submodules/2d-gaussian-splatting/submodules/diff-surfel-rasterization/third_party/glm/ -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"' '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"' -DTORCH_EXTENSION_NAME=_C -D_GLIBCXX_USE_CXX11_ABI=0 -gencode=arch=compute_89,code=compute_89 -gencode=arch=compute_89,code=sm_89 -ccbin /usr/bin/gcc-11 -std=c++17
+  creating /tmp/tmpalmksyxi.build-lib/diff_surfel_rasterization
+  /usr/bin/g++-11 -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /home/ubuntuurl/anaconda3/envs/3dgs/include -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /home/ubuntuurl/anaconda3/envs/3dgs/include -pthread -B /home/ubuntuurl/anaconda3/envs/3dgs/compiler_compat -shared -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/home/ubuntuurl/anaconda3/envs/3dgs/lib -Wl,-rpath-link,/home/ubuntuurl/anaconda3/envs/3dgs/lib -L/home/ubuntuurl/anaconda3/envs/3dgs/lib -fvisibility-inlines-hidden -fmessage-length=0 -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /home/ubuntuurl/anaconda3/envs/3dgs/include -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /home/ubuntuurl/anaconda3/envs/3dgs/include /tmp/tmp33_4x3zd.build-temp/cuda_rasterizer/backward.o /tmp/tmp33_4x3zd.build-temp/cuda_rasterizer/forward.o /tmp/tmp33_4x3zd.build-temp/cuda_rasterizer/rasterizer_impl.o /tmp/tmp33_4x3zd.build-temp/ext.o /tmp/tmp33_4x3zd.build-temp/rasterize_points.o -L/home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/torch/lib -L/usr/local/cuda-12.6/lib64 -lc10 -ltorch -ltorch_cpu -ltorch_python -lcudart -lc10_cuda -ltorch_cuda -o /tmp/tmpalmksyxi.build-lib/diff_surfel_rasterization/_C.cpython-310-x86_64-linux-gnu.so
+  copying /tmp/tmpalmksyxi.build-lib/diff_surfel_rasterization/_C.cpython-310-x86_64-linux-gnu.so -> diff_surfel_rasterization
+  Editable install will be performed using a meta path finder.
+
+  Options like `package-data`, `include/exclude-package-data` or
+  `packages.find.exclude/include` may have no effect.
+
+  adding '__editable___diff_surfel_rasterization_0_0_1_finder.py'
+  adding '__editable__.diff_surfel_rasterization-0.0.1.pth'
+  creating '/tmp/pip-ephem-wheel-cache-hb64xqh4/wheels/37/99/9b/a601cce16e06ac76d36f115d439af2811f481231ba2fbe080e/tmpvi4m7jg9/.tmp-ib_a1xz3/diff_surfel_rasterization-0.0.1-0.editable-cp310-cp310-linux_x86_64.whl' and adding '/tmp/tmp9wee6s4udiff_surfel_rasterization-0.0.1-0.editable-cp310-cp310-linux_x86_64.whl' to it
+  adding 'diff_surfel_rasterization-0.0.1.dist-info/licenses/LICENSE.md'
+  adding 'diff_surfel_rasterization-0.0.1.dist-info/METADATA'
+  adding 'diff_surfel_rasterization-0.0.1.dist-info/WHEEL'
+  adding 'diff_surfel_rasterization-0.0.1.dist-info/top_level.txt'
+  adding 'diff_surfel_rasterization-0.0.1.dist-info/RECORD'
+  /home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/setuptools/command/editable_wheel.py:351: InformationOnly: Editable installation.
+  !!
+
+          ********************************************************************************
+          Please be careful with folders in your working directory with the same
+          name as your package as they may take precedence during imports.
+          ********************************************************************************
+
+  !!
+    with strategy, WheelFile(wheel_path, "w") as wheel_obj:
+  Building editable for diff_surfel_rasterization (pyproject.toml): finished with status 'done'
+  Created wheel for diff_surfel_rasterization: filename=diff_surfel_rasterization-0.0.1-0.editable-cp310-cp310-linux_x86_64.whl size=5208 sha256=f3d135294fc90ab15ff90730217b84fd3187223852de4a67c8c242b5d51b5adc
+  Stored in directory: /tmp/pip-ephem-wheel-cache-hb64xqh4/wheels/37/99/9b/a601cce16e06ac76d36f115d439af2811f481231ba2fbe080e
+Successfully built diff_surfel_rasterization
+Installing collected packages: diff_surfel_rasterization
+  Attempting uninstall: diff_surfel_rasterization
+    Found existing installation: diff_surfel_rasterization 0.0.1
+    Uninstalling diff_surfel_rasterization-0.0.1:
+      Created temporary directory: /home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/~iff_surfel_rasterization
+      Removing file or directory /home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/diff_surfel_rasterization
+      Created temporary directory: /home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/~iff_surfel_rasterization-0.0.1-py3.10.egg-info
+      Removing file or directory /home/ubuntuurl/anaconda3/envs/3dgs/lib/python3.10/site-packages/diff_surfel_rasterization-0.0.1-py3.10.egg-info
+      Successfully uninstalled diff_surfel_rasterization-0.0.1
+
+Successfully installed diff_surfel_rasterization-0.0.1
+Remote version of pip: 25.3
+Local version of pip:  25.3
+Was pip installed by pip? False
+Removed build tracker: '/tmp/pip-build-tracker-x31nzggj'
