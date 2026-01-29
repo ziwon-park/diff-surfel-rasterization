@@ -269,7 +269,8 @@ renderCUDA(
 	uint32_t* __restrict__ n_contrib,
 	const float* __restrict__ bg_color,
 	float* __restrict__ out_color,
-	float* __restrict__ out_others)
+	float* __restrict__ out_others,
+	int* __restrict__ out_front_id)
 {
 	// Identify current tile and associated min/max pixel range.
 	auto block = cg::this_thread_block();
@@ -302,6 +303,7 @@ renderCUDA(
 	float T = 1.0f;
 	uint32_t contributor = 0;
 	uint32_t last_contributor = 0;
+	int front_id = -1; // Index of the first (front-most) contributing Gaussian
 	float C[CHANNELS] = { 0 };
 
 
@@ -394,6 +396,11 @@ renderCUDA(
 			}
 
 			float w = alpha * T;
+
+			// Record the first (front-most, depth-sorted) Gaussian that contributes
+			if (front_id < 0)
+				front_id = collected_id[j];
+
 #if RENDER_AXUTILITY
 			// Render depth distortion map
 			// Efficient implementation of distortion loss, see 2DGS' paper appendix.
@@ -433,6 +440,10 @@ renderCUDA(
 		for (int ch = 0; ch < CHANNELS; ch++)
 			out_color[ch * H * W + pix_id] = C[ch] + T * bg_color[ch];
 
+		// Write front Gaussian index (-1 if no Gaussian contributed)
+		if (out_front_id != nullptr)
+			out_front_id[pix_id] = front_id;
+
 #if RENDER_AXUTILITY
 		n_contrib[pix_id + H * W] = median_contributor;
 		final_T[pix_id + H * W] = M1;
@@ -462,7 +473,8 @@ void FORWARD::render(
 	uint32_t* n_contrib,
 	const float* bg_color,
 	float* out_color,
-	float* out_others)
+	float* out_others,
+	int* out_front_id)
 {
 	renderCUDA<NUM_CHANNELS> << <grid, block >> > (
 		ranges,
@@ -478,7 +490,8 @@ void FORWARD::render(
 		n_contrib,
 		bg_color,
 		out_color,
-		out_others);
+		out_others,
+		out_front_id);
 }
 
 void FORWARD::preprocess(int P, int D, int M,
