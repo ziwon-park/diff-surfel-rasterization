@@ -135,6 +135,105 @@ RasterizeGaussiansCUDA(
   return std::make_tuple(rendered, out_color, out_others, radii, geomBuffer, binningBuffer, imgBuffer);
 }
 
+std::tuple<int, torch::Tensor, torch::Tensor, torch::Tensor, torch::Tensor, torch::Tensor, torch::Tensor, torch::Tensor>
+RasterizeGaussiansCUDAWithFrontId(
+	const torch::Tensor& background,
+	const torch::Tensor& means3D,
+	const torch::Tensor& colors,
+	const torch::Tensor& opacity,
+	const torch::Tensor& scales,
+	const torch::Tensor& rotations,
+	const float scale_modifier,
+	const torch::Tensor& transMat_precomp,
+	const torch::Tensor& viewmatrix,
+	const torch::Tensor& projmatrix,
+	const float tan_fovx,
+	const float tan_fovy,
+	const int image_height,
+	const int image_width,
+	const torch::Tensor& sh,
+	const int degree,
+	const torch::Tensor& campos,
+	const bool prefiltered,
+	const bool debug)
+{
+  TORCH_CHECK(
+	means3D.ndimension() == 2 && means3D.size(1) == 3,
+	"means3D must have dimensions (num_points, 3)"
+  );
+
+  const int P = means3D.size(0);
+  const int H = image_height;
+  const int W = image_width;
+
+  CHECK_INPUT(background);
+  CHECK_INPUT(means3D);
+  CHECK_INPUT(colors);
+  CHECK_INPUT(opacity);
+  CHECK_INPUT(scales);
+  CHECK_INPUT(rotations);
+  CHECK_INPUT(transMat_precomp);
+  CHECK_INPUT(viewmatrix);
+  CHECK_INPUT(projmatrix);
+  CHECK_INPUT(sh);
+  CHECK_INPUT(campos);
+
+  auto int_opts = means3D.options().dtype(torch::kInt32);
+  auto float_opts = means3D.options().dtype(torch::kFloat32);
+
+  torch::Tensor out_color = torch::full({NUM_CHANNELS, H, W}, 0.0, float_opts);
+  torch::Tensor out_others = torch::full({3+3+1, H, W}, 0.0, float_opts);
+  torch::Tensor radii = torch::full({P}, 0, means3D.options().dtype(torch::kInt32));
+  torch::Tensor out_front_id = torch::full({H, W}, -1, int_opts);
+
+  torch::Device device(torch::kCUDA);
+  torch::TensorOptions options(torch::kByte);
+  torch::Tensor geomBuffer = torch::empty({0}, options.device(device));
+  torch::Tensor binningBuffer = torch::empty({0}, options.device(device));
+  torch::Tensor imgBuffer = torch::empty({0}, options.device(device));
+  std::function<char*(size_t)> geomFunc = resizeFunctional(geomBuffer);
+  std::function<char*(size_t)> binningFunc = resizeFunctional(binningBuffer);
+  std::function<char*(size_t)> imgFunc = resizeFunctional(imgBuffer);
+
+  int rendered = 0;
+  if(P != 0)
+  {
+	  int M = 0;
+	  if(sh.size(0) != 0)
+	  {
+		M = sh.size(1);
+	  }
+
+	  rendered = CudaRasterizer::Rasterizer::forward(
+		geomFunc,
+		binningFunc,
+		imgFunc,
+		P, degree, M,
+		background.contiguous().data_ptr<float>(),
+		W, H,
+		means3D.contiguous().data_ptr<float>(),
+		sh.contiguous().data_ptr<float>(),
+		colors.contiguous().data_ptr<float>(),
+		opacity.contiguous().data_ptr<float>(),
+		scales.contiguous().data_ptr<float>(),
+		scale_modifier,
+		rotations.contiguous().data_ptr<float>(),
+		transMat_precomp.contiguous().data_ptr<float>(),
+		viewmatrix.contiguous().data_ptr<float>(),
+		projmatrix.contiguous().data_ptr<float>(),
+		campos.contiguous().data_ptr<float>(),
+		tan_fovx,
+		tan_fovy,
+		prefiltered,
+		out_color.contiguous().data_ptr<float>(),
+		out_others.contiguous().data_ptr<float>(),
+		radii.contiguous().data_ptr<int>(),
+		out_front_id.contiguous().data_ptr<int>(),
+		debug);
+  }
+  return std::make_tuple(rendered, out_color, out_others, radii, out_front_id, geomBuffer, binningBuffer, imgBuffer);
+}
+
 std::tuple<torch::Tensor, torch::Tensor, torch::Tensor, torch::Tensor, torch::Tensor, torch::Tensor, torch::Tensor, torch::Tensor>
  RasterizeGaussiansBackwardCUDA(
 	 const torch::Tensor& background,
